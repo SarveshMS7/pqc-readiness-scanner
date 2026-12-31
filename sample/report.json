@@ -1,0 +1,94 @@
+{
+  "project": "example",
+  "created": "2026-12-31T04:36:05.495605+00:00",
+  "files": 4,
+  "skipped": [],
+  "summary": {
+    "Review": 5,
+    "Plan migration": 2
+  },
+  "findings": [
+    {
+      "file": "events.js",
+      "line": 2,
+      "algorithm": "RS256",
+      "evidence": "Line pattern",
+      "family": "Classical",
+      "status": "Review",
+      "action": "Check verifier and trust-store support for ML-DSA or SLH-DSA. Test signature sizes and plan a staged key rotation.",
+      "certificate": null
+    },
+    {
+      "file": "events.js",
+      "line": 3,
+      "algorithm": "AES-256-GCM",
+      "evidence": "Line pattern",
+      "family": "Symmetric / hash",
+      "status": "Review",
+      "action": "Record parameters and key management. No automatic public-key migration applies to this primitive.",
+      "certificate": null
+    },
+    {
+      "file": "localhost.crt",
+      "line": null,
+      "algorithm": "RSA",
+      "evidence": "Certificate key",
+      "family": "Classical",
+      "status": "Plan migration",
+      "action": "Trace the key to its use. For signatures evaluate ML-DSA. For key establishment assess protocol support for ML-KEM.",
+      "certificate": {
+        "fingerprint": "7bc7954c2338916dc54fed9acc9cbb2a26f82e2283362c0e3c8830cd02ef68fa",
+        "expires": "2036-12-28T04:34:26+00:00",
+        "validity": "Within dates",
+        "key_bits": 2048,
+        "signature_oid": "1.2.840.113549.1.1.11"
+      }
+    },
+    {
+      "file": "localhost.crt",
+      "line": null,
+      "algorithm": "RSA signature",
+      "evidence": "Issuer signature",
+      "family": "Classical",
+      "status": "Plan migration",
+      "action": "Check verifier and trust-store support for ML-DSA or SLH-DSA. Test signature sizes and plan a staged key rotation.",
+      "certificate": {
+        "fingerprint": "7bc7954c2338916dc54fed9acc9cbb2a26f82e2283362c0e3c8830cd02ef68fa",
+        "expires": "2036-12-28T04:34:26+00:00",
+        "validity": "Within dates",
+        "key_bits": 2048,
+        "signature_oid": "1.2.840.113549.1.1.11"
+      }
+    },
+    {
+      "file": "package.json",
+      "line": 1,
+      "algorithm": "jsonwebtoken",
+      "evidence": "Dependency",
+      "family": "Dependency",
+      "status": "Review",
+      "action": "Trace signing and verification settings to the actual algorithm and key type. Do not infer them from the library name.",
+      "certificate": null
+    },
+    {
+      "file": "service.py",
+      "line": 2,
+      "algorithm": "ML-KEM-768",
+      "evidence": "Argument",
+      "family": "PQC",
+      "status": "Review",
+      "action": "Verify the active implementation, parameters, protocol support and interoperability. A reference alone does not establish readiness.",
+      "certificate": null
+    },
+    {
+      "file": "service.py",
+      "line": 3,
+      "algorithm": "ML-DSA-65",
+      "evidence": "Argument",
+      "family": "PQC",
+      "status": "Review",
+      "action": "Verify the active implementation, parameters, protocol support and interoperability. A reference alone does not establish readiness.",
+      "certificate": null
+    }
+  ]
+}
