@@ -1,0 +1,247 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:2e01050b-6075-4a90-a0ce-e9a7c5b9c773",
+  "metadata": {
+    "timestamp": "2026-12-31T04:36:05.495605+00:00"
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-0",
+      "name": "RS256",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "events.js"
+        },
+        {
+          "name": "pqc:line",
+          "value": "2"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Line pattern"
+        },
+        {
+          "name": "pqc:family",
+          "value": "Classical"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Review"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Check verifier and trust-store support for ML-DSA or SLH-DSA. Test signature sizes and plan a staged key rotation."
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-1",
+      "name": "AES-256-GCM",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "events.js"
+        },
+        {
+          "name": "pqc:line",
+          "value": "3"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Line pattern"
+        },
+        {
+          "name": "pqc:family",
+          "value": "Symmetric / hash"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Review"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Record parameters and key management. No automatic public-key migration applies to this primitive."
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-2",
+      "name": "RSA",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "localhost.crt"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Certificate key"
+        },
+        {
+          "name": "pqc:family",
+          "value": "Classical"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Plan migration"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Trace the key to its use. For signatures evaluate ML-DSA. For key establishment assess protocol support for ML-KEM."
+        },
+        {
+          "name": "pqc:fingerprint",
+          "value": "7bc7954c2338916dc54fed9acc9cbb2a26f82e2283362c0e3c8830cd02ef68fa"
+        },
+        {
+          "name": "pqc:expires",
+          "value": "2036-12-28T04:34:26+00:00"
+        },
+        {
+          "name": "pqc:validity",
+          "value": "Within dates"
+        },
+        {
+          "name": "pqc:key_bits",
+          "value": "2048"
+        },
+        {
+          "name": "pqc:signature_oid",
+          "value": "1.2.840.113549.1.1.11"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-3",
+      "name": "RSA signature",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "localhost.crt"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Issuer signature"
+        },
+        {
+          "name": "pqc:family",
+          "value": "Classical"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Plan migration"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Check verifier and trust-store support for ML-DSA or SLH-DSA. Test signature sizes and plan a staged key rotation."
+        },
+        {
+          "name": "pqc:fingerprint",
+          "value": "7bc7954c2338916dc54fed9acc9cbb2a26f82e2283362c0e3c8830cd02ef68fa"
+        },
+        {
+          "name": "pqc:expires",
+          "value": "2036-12-28T04:34:26+00:00"
+        },
+        {
+          "name": "pqc:validity",
+          "value": "Within dates"
+        },
+        {
+          "name": "pqc:key_bits",
+          "value": "2048"
+        },
+        {
+          "name": "pqc:signature_oid",
+          "value": "1.2.840.113549.1.1.11"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-5",
+      "name": "ML-KEM-768",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "service.py"
+        },
+        {
+          "name": "pqc:line",
+          "value": "2"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Argument"
+        },
+        {
+          "name": "pqc:family",
+          "value": "PQC"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Review"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Verify the active implementation, parameters, protocol support and interoperability. A reference alone does not establish readiness."
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "asset-6",
+      "name": "ML-DSA-65",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "properties": [
+        {
+          "name": "pqc:file",
+          "value": "service.py"
+        },
+        {
+          "name": "pqc:line",
+          "value": "3"
+        },
+        {
+          "name": "pqc:evidence",
+          "value": "Argument"
+        },
+        {
+          "name": "pqc:family",
+          "value": "PQC"
+        },
+        {
+          "name": "pqc:status",
+          "value": "Review"
+        },
+        {
+          "name": "pqc:action",
+          "value": "Verify the active implementation, parameters, protocol support and interoperability. A reference alone does not establish readiness."
+        }
+      ]
+    }
+  ]
+}
